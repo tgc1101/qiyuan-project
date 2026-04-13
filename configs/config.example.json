@@ -1,0 +1,15 @@
+{
+  "app_name": "qiyuan-project",
+  "version": "0.1.0",
+  "author": "tgc1101",
+  "file_automation": {
+    "default_source_dir": "C:/Users/Downloads",
+    "default_target_dir": "C:/Users/Downloads/organized"
+  },
+  "web_automation": {
+    "timeout": 10
+  },
+  "data_processing": {
+    "default_encoding": "utf-8-sig"
+  }
+}
